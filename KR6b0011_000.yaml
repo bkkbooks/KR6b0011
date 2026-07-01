@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0011/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘本生心地觀經淺註
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X20/X20n0367.xml
+    old_id: X20n0367
+hash: sha256:3a6b08c9441a996a1bb815d81489ed8a1ced4e4ee5926b2f780761c38c113444

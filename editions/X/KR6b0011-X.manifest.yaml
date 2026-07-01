@@ -1,0 +1,30 @@
+canonical_identifier: bkk:krp/KR6b0011/X/v1
+canonical_location: https://kanripo.org/bkk/KR6b0011/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘本生心地觀經淺註
+  identifiers:
+    krp: KR6b0011
+    cbeta: X20n0367
+    cbeta_old_id: X20n0367
+    authorityid: CA0000293
+    json_key: X0367
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X20/X20n0367.xml
+    old_id: X20n0367
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6b0011_000-X.yaml, hash: 'sha256:3a6b08c9441a996a1bb815d81489ed8a1ced4e4ee5926b2f780761c38c113444'}
+  - {seq: 2, filename: KR6b0011_002-X.yaml, hash: 'sha256:27a5ab0e0f3cb2fe213cc6d7bd6e31ce96568ad48453083e87b0f7b678426455'}
+  - {seq: 3, filename: KR6b0011_003-X.yaml, hash: 'sha256:2270a21351ea45bf43cd26fd72859a9afedde493f627f3189c1523a053dd96cb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6b0011_000-X.markers.yaml, hash: 'sha256:7ad01140f9c17c92b08b3fa280b14083f968be0ca477914cbf58c4476fd8cf18'}
+  - {seq: 2, role: markers, filename: assets/KR6b0011_002-X.markers.yaml, hash: 'sha256:c5530a2ee1a515b3e575ccd5b90457851713eff828661b221f967d999fdd772d'}
+  - {seq: 3, role: markers, filename: assets/KR6b0011_003-X.markers.yaml, hash: 'sha256:9bdfd7f286c6a636d528dd5677464794056c93eca5b011e1fd787c591f3b6492'}
+table_of_contents: []
+hash: sha256:8c5ed52d40eb3f32484a5c7a31960ce680fffbf175134a110b8ae97533a74ab3
