@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6b0011/v1
 canonical_location: https://kanripo.org/bkk/KR6b0011/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大乘本生心地觀經淺註
   identifiers:
@@ -22,11 +22,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6b0011_000.yaml, hash: 'sha256:3a6b08c9441a996a1bb815d81489ed8a1ced4e4ee5926b2f780761c38c113444'}
-  - {seq: 2, filename: KR6b0011_002.yaml, hash: 'sha256:27a5ab0e0f3cb2fe213cc6d7bd6e31ce96568ad48453083e87b0f7b678426455'}
-  - {seq: 3, filename: KR6b0011_003.yaml, hash: 'sha256:2270a21351ea45bf43cd26fd72859a9afedde493f627f3189c1523a053dd96cb'}
+  - {seq: 2, filename: KR6b0011_002.yaml, hash: 'sha256:47533d50a0e8aab4184d77195dae44d8e5e2f154c52b5b55006bca09ce1ccfad'}
+  - {seq: 3, filename: KR6b0011_003.yaml, hash: 'sha256:3aa1a481be4bbe8d44974607328622d757193d87c19080cc7e618624adb8ca06'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6b0011_000.markers.yaml, hash: 'sha256:ab6cae7b7dffd99dc49270a6143b87e29827ff6e85a832ad751c7235fc12294f'}
-  - {seq: 2, role: markers, filename: assets/KR6b0011_002.markers.yaml, hash: 'sha256:09e3b3288bb12066b000a685a3805dc0afa877ef1fd31ee8c4cbffc5bcde2cc9'}
-  - {seq: 3, role: markers, filename: assets/KR6b0011_003.markers.yaml, hash: 'sha256:f0ed42303fa6c45a368d3a165d930d3dfcaa4fddb5020434b854d878926e7c37'}
+  - {seq: 2, role: markers, filename: assets/KR6b0011_002.markers.yaml, hash: 'sha256:791adb43740d10ddadeacafee1feca84101cb14431d6ad34dd79826fe8e1f93f'}
+  - {seq: 3, role: markers, filename: assets/KR6b0011_003.markers.yaml, hash: 'sha256:1b7c6e5e905acc0469474840ee67b31744e6904c3cc6f036a8383afad1d6d80b'}
 table_of_contents: []
-hash: sha256:8911fb32a4fd41e3ab726cfa139be0b3ecdca261ddc8cf3672d622ca73f938ef
+hash: sha256:77de35d53d511db5fde2ba5639bb0b83315ba429f7394751571698f50e07558c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
