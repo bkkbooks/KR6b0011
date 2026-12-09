@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6b0011/v1
 canonical_location: https://kanripo.org/bkk/KR6b0011/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 大乘本生心地觀經淺註
   identifiers:
-    alt_id:
-    - X20n0367
+    krp: KR6b0011
+    cbeta: X20n0367
+    cbeta_old_id: X20n0367
+    authorityid: CA0000293
+    json_key: X0367
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X20/X20n0367.xml
@@ -15,21 +18,55 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍續
-  label: 卍續
-  source_xml_id: wit.orig
-- short: X
+- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
 assets:
   parts:
   - {seq: 0, filename: KR6b0011_000.yaml, hash: 'sha256:3a6b08c9441a996a1bb815d81489ed8a1ced4e4ee5926b2f780761c38c113444'}
-  - {seq: 2, filename: KR6b0011_002.yaml, hash: 'sha256:47533d50a0e8aab4184d77195dae44d8e5e2f154c52b5b55006bca09ce1ccfad'}
-  - {seq: 3, filename: KR6b0011_003.yaml, hash: 'sha256:3aa1a481be4bbe8d44974607328622d757193d87c19080cc7e618624adb8ca06'}
+  - {seq: 2, filename: KR6b0011_002.yaml, hash: 'sha256:6a01464216e82a1080a03c2d45c850cfeb808b3fec0fef4c3a640f3b421fec4a'}
+  - {seq: 3, filename: KR6b0011_003.yaml, hash: 'sha256:019e390cd7454f0cb5ddb54108dd9f8d71a0f2522f0e97ceb31379c528a78163'}
+  - {seq: 4, filename: KR6b0011_004.yaml, hash: 'sha256:e099e523481f8d745eb620ac9c81fecfea40bd4ae4d2f853b9ca87f228260f32'}
+  - {seq: 5, filename: KR6b0011_005.yaml, hash: 'sha256:8b55396a659d18bf93d3dcd137086a79fdd2f1534f42aca7d6e1774bebee37fc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0011_000.markers.yaml, hash: 'sha256:ab6cae7b7dffd99dc49270a6143b87e29827ff6e85a832ad751c7235fc12294f'}
-  - {seq: 2, role: markers, filename: assets/KR6b0011_002.markers.yaml, hash: 'sha256:791adb43740d10ddadeacafee1feca84101cb14431d6ad34dd79826fe8e1f93f'}
-  - {seq: 3, role: markers, filename: assets/KR6b0011_003.markers.yaml, hash: 'sha256:1b7c6e5e905acc0469474840ee67b31744e6904c3cc6f036a8383afad1d6d80b'}
-table_of_contents: []
-hash: sha256:77de35d53d511db5fde2ba5639bb0b83315ba429f7394751571698f50e07558c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+  - {seq: 0, role: markers, filename: assets/KR6b0011_000.markers.yaml, hash: 'sha256:6fe1126bdd7a7b9acb004daf083a61335a5f0d9f5b802e291f90b2edaf63dd92'}
+  - {seq: 2, role: markers, filename: assets/KR6b0011_002.markers.yaml, hash: 'sha256:fcde6507c5ea9448fdb6d8e3a9aa5aabcdc167757ac48e94beb769ee071f6161'}
+  - {seq: 3, role: markers, filename: assets/KR6b0011_003.markers.yaml, hash: 'sha256:6d33797e05f4c4b2d133bc290333eadefab14e84c5592fa6dd221f98201b608a'}
+  - {seq: 4, role: markers, filename: assets/KR6b0011_004.markers.yaml, hash: 'sha256:d0a53ab3b3b559f8a6b5d4b5922c318257d838c2634ad521ef4411eec7425d8a'}
+  - {seq: 5, role: markers, filename: assets/KR6b0011_005.markers.yaml, hash: 'sha256:2ed1abeade5f49408cfe5cdac5ef55e191ebb9bd3793ddb932dfc7ff28ad23a8'}
+table_of_contents:
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-juan-start, span: [body, 0, 32979]}
+  label: 大乘本生心觀經淺註卷第一本
+  type: juan
+  level: 1
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-1, span: [body, 12, 12]}
+  label: 九總釋名題
+  type: mulu
+  level: 1
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-2, span: [body, 1455, 1455]}
+  label: 十別解文義
+  type: mulu
+  level: 1
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-3, span: [body, 1470, 1470]}
+  label: 前文
+  type: mulu
+  level: 2
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-4, span: [body, 6933, 6933]}
+  label: 序品第一
+  type: mulu
+  level: 2
+- ref: {seq: 3, marker_id: KR6b0011_X_1b-juan-start, span: [body, 0, 27289]}
+  label: 大乘本生心地觀經淺註卷第一末
+  type: juan
+  level: 1
+- ref: {seq: 4, marker_id: KR6b0011_X_002-juan-start, span: [body, 0, 37182]}
+  label: 大乘本生心地觀經淺註卷第二
+  type: juan
+  level: 1
+- ref: {seq: 4, marker_id: KR6b0011_X_002-mulu-1, span: [body, 12, 12]}
+  label: 報恩品第二
+  type: mulu
+  level: 2
+- ref: {seq: 5, marker_id: KR6b0011_X_003-juan-start, span: [body, 0, 38145]}
+  label: 大乘本生心地觀經淺註卷第三
+  type: juan
+  level: 1
+hash: sha256:5c730f8d47d4553704062a3757443a03e0f1c081d465e10ace9899ff4e9883e8

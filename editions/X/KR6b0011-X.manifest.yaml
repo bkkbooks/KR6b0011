@@ -20,11 +20,51 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6b0011_000-X.yaml, hash: 'sha256:3a6b08c9441a996a1bb815d81489ed8a1ced4e4ee5926b2f780761c38c113444'}
-  - {seq: 2, filename: KR6b0011_002-X.yaml, hash: 'sha256:27a5ab0e0f3cb2fe213cc6d7bd6e31ce96568ad48453083e87b0f7b678426455'}
-  - {seq: 3, filename: KR6b0011_003-X.yaml, hash: 'sha256:2270a21351ea45bf43cd26fd72859a9afedde493f627f3189c1523a053dd96cb'}
+  - {seq: 2, filename: KR6b0011_002-X.yaml, hash: 'sha256:6a01464216e82a1080a03c2d45c850cfeb808b3fec0fef4c3a640f3b421fec4a'}
+  - {seq: 3, filename: KR6b0011_003-X.yaml, hash: 'sha256:019e390cd7454f0cb5ddb54108dd9f8d71a0f2522f0e97ceb31379c528a78163'}
+  - {seq: 4, filename: KR6b0011_004-X.yaml, hash: 'sha256:e099e523481f8d745eb620ac9c81fecfea40bd4ae4d2f853b9ca87f228260f32'}
+  - {seq: 5, filename: KR6b0011_005-X.yaml, hash: 'sha256:8b55396a659d18bf93d3dcd137086a79fdd2f1534f42aca7d6e1774bebee37fc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0011_000-X.markers.yaml, hash: 'sha256:7ad01140f9c17c92b08b3fa280b14083f968be0ca477914cbf58c4476fd8cf18'}
-  - {seq: 2, role: markers, filename: assets/KR6b0011_002-X.markers.yaml, hash: 'sha256:c5530a2ee1a515b3e575ccd5b90457851713eff828661b221f967d999fdd772d'}
-  - {seq: 3, role: markers, filename: assets/KR6b0011_003-X.markers.yaml, hash: 'sha256:9bdfd7f286c6a636d528dd5677464794056c93eca5b011e1fd787c591f3b6492'}
-table_of_contents: []
-hash: sha256:8c5ed52d40eb3f32484a5c7a31960ce680fffbf175134a110b8ae97533a74ab3
+  - {seq: 0, role: markers, filename: assets/KR6b0011_000-X.markers.yaml, hash: 'sha256:35fbd6267159b5785fc563c0a59b3244d96109974cbbff38a8f0e4e0b89d3ef7'}
+  - {seq: 2, role: markers, filename: assets/KR6b0011_002-X.markers.yaml, hash: 'sha256:115f7441781fb20d9d3ea047bb45c25c3d76d7ea9d0bf336b51d117023235fd6'}
+  - {seq: 3, role: markers, filename: assets/KR6b0011_003-X.markers.yaml, hash: 'sha256:c5c419d84ffb14eaa0effdf441a03b5f746f4ac14c305c13bb81a60984871c37'}
+  - {seq: 4, role: markers, filename: assets/KR6b0011_004-X.markers.yaml, hash: 'sha256:d03fd1576315158f75f351ccfc4f87793a163b7fd072582a9fca0822581137fb'}
+  - {seq: 5, role: markers, filename: assets/KR6b0011_005-X.markers.yaml, hash: 'sha256:58f02f594b53d7e4b349d9b5f061a80ce71565a3f720bb8131954bddf2745155'}
+table_of_contents:
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-juan-start, span: [body, 0, 32979]}
+  label: 大乘本生心觀經淺註卷第一本
+  type: juan
+  level: 1
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-1, span: [body, 12, 12]}
+  label: 九總釋名題
+  type: mulu
+  level: 1
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-2, span: [body, 1455, 1455]}
+  label: 十別解文義
+  type: mulu
+  level: 1
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-3, span: [body, 1470, 1470]}
+  label: 前文
+  type: mulu
+  level: 2
+- ref: {seq: 2, marker_id: KR6b0011_X_1a-mulu-4, span: [body, 6933, 6933]}
+  label: 序品第一
+  type: mulu
+  level: 2
+- ref: {seq: 3, marker_id: KR6b0011_X_1b-juan-start, span: [body, 0, 27289]}
+  label: 大乘本生心地觀經淺註卷第一末
+  type: juan
+  level: 1
+- ref: {seq: 4, marker_id: KR6b0011_X_002-juan-start, span: [body, 0, 37182]}
+  label: 大乘本生心地觀經淺註卷第二
+  type: juan
+  level: 1
+- ref: {seq: 4, marker_id: KR6b0011_X_002-mulu-1, span: [body, 12, 12]}
+  label: 報恩品第二
+  type: mulu
+  level: 2
+- ref: {seq: 5, marker_id: KR6b0011_X_003-juan-start, span: [body, 0, 38145]}
+  label: 大乘本生心地觀經淺註卷第三
+  type: juan
+  level: 1
+hash: sha256:8d8038d94e2e7a19e6004c9cce404594464f6d613008f474ae1d05dd292034ba
